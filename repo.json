@@ -1,0 +1,13 @@
+{
+  "name": "snoozey-reels",
+  "description": "Claude skill: turn a raw idea into a Reel script with scored hooks, a shot list and a timed beat sheet.",
+  "topics": [
+    "claude-code",
+    "claude-skills",
+    "instagram",
+    "reels",
+    "short-form-video",
+    "scriptwriting",
+    "content-creation"
+  ]
+}
